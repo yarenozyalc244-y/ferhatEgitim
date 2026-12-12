@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Ferhat Eğitim Kurumları · Proje Afişi (A3)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   A3 SERGİ AFİŞİ — Ferhat Eğitim Kurumları
+   Şablon 3 "Gece / Ağ" tasarım dilinden türetildi.
+   Boyut: 297 × 420 mm (A3 dikey)
+   ========================================================= */
+@page { size: 297mm 420mm; margin: 0; }
+:root {
+  --bg: #0d1220; --bg-2: #131a2c; --card: rgba(255,255,255,.03);
+  --ink: #e6ebf2; --muted: #8a94a8; --accent: #8fb8de; --accent-2: #c9d6e6;
+  --line: rgba(255,255,255,.09);
+  --head: 'Space Grotesk', system-ui, sans-serif;
+  --sans: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #05070d; }
+body { font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.poster { position: relative; width: 297mm; height: 420mm; margin: 0 auto; overflow: hidden; background:
+  radial-gradient(120mm 90mm at 85% 6%, rgba(143,184,222,.16), transparent 70%),
+  radial-gradient(140mm 110mm at 0% 46%, rgba(143,184,222,.07), transparent 70%),
+  radial-gradient(160mm 120mm at 100% 100%, rgba(143,184,222,.09), transparent 70%),
+  var(--bg); }
+#net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.inner { position: relative; z-index: 1; height: 100%; padding: 9.5mm 14mm 11mm; display: flex; flex-direction: column; gap: 5.2mm; }
+
+/* ---------- ortak ---------- */
+.label { display: inline-flex; align-items: center; gap: 2.2mm; padding: 1.5mm 3.6mm; border: .3mm solid rgba(143,184,222,.35); border-radius: 20mm; background: rgba(143,184,222,.06);
+  font: 500 9pt var(--sans); color: var(--accent); letter-spacing: .02em; white-space: nowrap; }
+.label::before { content: ''; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--accent); box-shadow: 0 0 2.4mm var(--accent); }
+.shine { background: linear-gradient(100deg, var(--accent) 0%, #e6ebf2 45%, #8a94a8 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sec-title { display: flex; align-items: baseline; gap: 3.5mm; margin-bottom: 3mm; }
+.sec-title .no { font: 500 8.5pt var(--mono); color: var(--accent); letter-spacing: .08em; }
+.sec-title h2 { font: 600 17pt/1 var(--head); letter-spacing: -.02em; }
+.sec-title .rule { flex: 1; height: .25mm; background: linear-gradient(90deg, var(--line), transparent); align-self: center; }
+.inner > * { flex-shrink: 0; }
+.card { background: linear-gradient(160deg, rgba(255,255,255,.045), rgba(255,255,255,.015)); border: .3mm solid var(--line); border-radius: 4.5mm; }
+
+/* ---------- üst bar ---------- */
+.top { display: flex; align-items: center; justify-content: space-between; }
+.logos { display: flex; flex-direction: column; align-items: center; gap: 1.6mm; }
+.logos .row { display: flex; align-items: center; gap: 3mm; }
+.badge { width: 14mm; height: 14mm; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden;
+  box-shadow: 0 0 0 .5mm rgba(143,184,222,.45), 0 3mm 8mm -3mm rgba(0,0,0,.7); }
+.badge img { display: block; }
+.badge.uni img { width: 82%; height: 82%; object-fit: contain; }
+/* logo dairesi görselde ortalı değil (merkez 800,750 · çap 1377 / 1600 px): daireyi rozetin %94'üne ortala */
+.badge.club { position: relative; }
+.badge.club img { position: absolute; width: 109.2%; height: 109.2%; left: -4.58%; top: -1.23%; max-width: none; }
+.brand { display: flex; align-items: center; gap: 3.2mm; }
+.brand svg { width: 14mm; height: 14mm; }
+.brand b { display: block; font: 600 17pt/1 var(--head); letter-spacing: -.02em; }
+.brand small { display: block; margin-top: 1.2mm; font: 500 7pt var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+
+/* ---------- hero ---------- */
+.hero { display: grid; grid-template-columns: 1fr 136mm; gap: 6mm; align-items: center; }
+.hero h1 { margin: 3.6mm 0 3.6mm; font: 600 39pt/.98 var(--head); letter-spacing: -.035em; }
+.hero p.lead { font-size: 10.6pt; line-height: 1.52; color: #aab3c4; max-width: 112mm; }
+.hero p.lead b { color: var(--ink); font-weight: 600; }
+.pills { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 4.2mm; }
+.pills span { padding: 1.3mm 3.2mm; border-radius: 20mm; border: .3mm solid var(--line); background: rgba(255,255,255,.03); font: 500 8.5pt var(--sans); color: var(--accent-2); }
+
+.mock { position: relative; height: 84mm; }
+.browser { position: absolute; left: 0; top: 0; width: 118mm; border-radius: 3.6mm; overflow: hidden; border: .3mm solid rgba(255,255,255,.14); background: #0b101c;
+  box-shadow: 0 10mm 26mm -8mm rgba(0,0,0,.8), 0 0 0 1.6mm rgba(143,184,222,.05); }
+.browser .bar { display: flex; align-items: center; gap: 1.4mm; height: 6.4mm; padding: 0 3mm; background: #161d30; border-bottom: .3mm solid rgba(255,255,255,.07); }
+.browser .bar i { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: #3a4458; }
+.browser .bar span { margin-left: 3mm; flex: 1; height: 3.6mm; border-radius: 2mm; background: rgba(255,255,255,.05); font: 500 6pt/3.6mm var(--mono); color: var(--muted); padding-left: 2.4mm; }
+.browser img { display: block; width: 100%; }
+.phone { position: absolute; right: 0; bottom: 0; width: 29mm; padding: 1.6mm; border-radius: 6.5mm; background: #1b2338; border: .3mm solid rgba(255,255,255,.18);
+  box-shadow: 0 8mm 20mm -4mm rgba(0,0,0,.85), 0 0 0 .8mm rgba(13,18,32,1); }
+.phone img { display: block; width: 100%; border-radius: 5mm; }
+.mock .tag { position: absolute; font: 500 7pt var(--mono); color: var(--accent); letter-spacing: .06em; }
+
+/* ---------- rakamlar ---------- */
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); }
+.stat { padding: 2.8mm 4mm; border-left: .3mm solid var(--line); }
+.stat:first-child { border-left: 0; }
+.stat strong { display: block; font: 600 20pt/1 var(--head); letter-spacing: -.03em; }
+.stat span { display: block; margin-top: 1.4mm; font-size: 8.3pt; color: var(--muted); }
+
+/* ---------- özellikler + teknolojiler ---------- */
+.mid { display: grid; grid-template-columns: 1fr 88mm; gap: 6mm; }
+.mid > div:first-child { display: flex; flex-direction: column; }
+.features { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 2.6mm; }
+.feat { padding: 3mm 3.6mm 3.2mm; display: grid; grid-template-columns: 9mm 1fr; gap: 0 3.2mm; align-items: center; }
+.feat .ic { width: 9mm; height: 9mm; border-radius: 2.6mm; display: grid; place-items: center; border: .3mm solid rgba(143,184,222,.3); background: rgba(143,184,222,.07); color: var(--accent); }
+.feat .ic svg { width: 4.8mm; height: 4.8mm; }
+.feat h3 { font: 600 10.4pt/1.2 var(--head); letter-spacing: -.01em; margin: .2mm 0 1mm; }
+.feat p { font-size: 8pt; line-height: 1.45; color: #a3adbf; }
+.feat code { font: 500 7.6pt var(--mono); color: var(--accent-2); }
+
+.tech { padding: 3.8mm 4.2mm; display: flex; flex-direction: column; }
+.tech h4 { font: 500 7.5pt var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 2.6mm; }
+.chips { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+.chip { display: inline-flex; align-items: center; gap: 1.5mm; padding: 1.1mm 2.4mm 1.1mm 1.3mm; border-radius: 20mm; border: .3mm solid var(--line); background: rgba(255,255,255,.035); font: 500 8pt var(--sans); }
+.chip i { width: 4.6mm; height: 4.6mm; border-radius: 50%; display: grid; place-items: center; font: 700 5.2pt var(--mono); font-style: normal; color: var(--bg); background: var(--accent); }
+.chip.alt i { background: var(--accent-2); }
+.chip.dim i { background: #5d6a82; color: var(--ink); }
+.arch { margin-top: 3.6mm; padding-top: 3.4mm; border-top: .3mm solid var(--line); }
+.arch svg { display: block; width: 100%; height: auto; }
+.arch-note { margin-top: 2.4mm; font-size: 7.6pt; line-height: 1.5; color: var(--muted); }
+.zero { margin-top: auto; padding: 3mm 3.4mm; border-radius: 3mm; background: rgba(143,184,222,.08); border: .3mm dashed rgba(143,184,222,.35); font-size: 8.2pt; line-height: 1.45; color: var(--accent-2); }
+.zero b { color: var(--ink); }
+
+/* ---------- ekran görüntüleri ---------- */
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm 3.4mm; }
+.shot figure { margin: 0; }
+.shot .frame { border-radius: 2.6mm; overflow: hidden; border: .3mm solid rgba(255,255,255,.12); background: #0b101c; box-shadow: 0 4mm 10mm -4mm rgba(0,0,0,.7); }
+.shot img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+.shot figcaption { display: flex; gap: 2mm; align-items: baseline; margin-top: 1.8mm; font: 600 8.6pt var(--head); }
+.shot figcaption em { font: 500 6.8pt var(--mono); font-style: normal; color: var(--accent); }
+.shot figcaption span { font: 400 7.4pt var(--sans); color: var(--muted); margin-left: auto; white-space: nowrap; }
+
+/* ---------- alt bilgi: öğrenci & ders ---------- */
+.foot { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 60mm; gap: 0; padding: 0; overflow: hidden; }
+.foot > div { padding: 4.4mm 6mm; display: flex; flex-direction: column; justify-content: center; }
+.foot > div + div { border-left: .3mm solid var(--line); }
+.foot h5 { font: 500 8pt var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 2.6mm; }
+.foot .name { font: 600 19pt/1.15 var(--head); letter-spacing: -.02em; }
+.foot .motto { background: linear-gradient(150deg, rgba(143,184,222,.16), rgba(143,184,222,.04)); display: flex; flex-direction: column; justify-content: center; }
+.foot .motto b { font: 600 15pt/1.1 var(--head); letter-spacing: -.02em; }
+.foot .motto > span { margin-top: 1.8mm; font-size: 8pt; color: var(--muted); }
+
+@media screen { body { padding: 10mm 0; } .poster { box-shadow: 0 0 0 1px #222; } }
+@media print { body { padding: 0; background: var(--bg); } }
+</style>
+</head>
+<body>
+<!--
+  ===================== DÜZENLEME =====================
+  Proje yürütücüsü ve danışman adlarını aşağıdaki BILGI nesnesinden
+  değiştirin; afiş açıldığında yerlerine yazılır.
+  =====================================================
+-->
+<script>
+var BILGI = {
+  yurutucu: 'Aleyna Yaren Özyalçın',
+  danisman: 'Ferhat Perçin'
+};
+</script>
+
+<div class="poster">
+  <svg id="net" aria-hidden="true"></svg>
+  <div class="inner">
+
+    <!-- ÜST BAR -->
+    <header class="top">
+      <div class="brand">
+        <svg viewBox="12 12 96 96"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f4f8"/><stop offset="1" stop-color="#8fb8de"/></linearGradient></defs><circle cx="60" cy="60" r="45" fill="#131a2c" stroke="url(#g1)" stroke-width="2.4"/><circle cx="60" cy="60" r="39" fill="none" stroke="#8fb8de" stroke-opacity=".35" stroke-width="1"/><path d="M48 78V42h24M48 60h18" fill="none" stroke="url(#g1)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#131a2c" stroke="#8fb8de" stroke-width="1.8"><circle cx="72" cy="42" r="3.6"/><circle cx="66" cy="60" r="3.6"/><circle cx="48" cy="42" r="3.6"/></g><circle cx="48" cy="78" r="6.5" fill="#8fb8de" fill-opacity=".22"/><circle cx="48" cy="78" r="4" fill="#f1f4f8"/></svg>
+        <div><b>Ferhat</b><small>Eğitim Kurumları</small></div>
+      </div>
+      <div class="logos">
+        <div class="row">
+          <span class="badge uni"><img src="mavi-logo.png" alt="Samsun Üniversitesi"></span>
+          <span class="badge club"><img src="topluluk-logo.jpeg" alt="Bilişim Teknolojileri"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <span class="label">Proje Tanıtımı · 2026</span>
+        <h1>Bilişimin<br>küresel ağı,<br><span class="shine">tek bir sitede.</span></h1>
+        <p class="lead"><b>Ferhat Eğitim Kurumları</b>, Samsun merkezli ve Avrupa'da üç kampüsü olan bir bilişim okulunun <b>tanıtım ve online kurs sitesi</b>. Ziyaretçiler kursları filtreleyip inceleyebilir, akademisyen profillerine ve 3D kampüs haritasına göz atabilir, üye olup kursları sepete ekleyerek satın alma akışını deneyimleyebilir.</p>
+        <div class="pills"><span>Gece / Ağ teması</span><span>Mobil uyumlu</span><span>Framework yok</span><span>Sunucusuz</span></div>
+      </div>
+      <div class="mock">
+        <div class="browser">
+          <div class="bar"><i></i><i></i><i></i><span>localhost / ferhat-egitim / index.html</span></div>
+          <img src="img/anasayfa.jpg" alt="Anasayfa">
+        </div>
+        <div class="phone"><img src="img/mobil.jpg" alt="Mobil görünüm"></div>
+      </div>
+    </section>
+
+    <!-- RAKAMLAR -->
+    <section class="card stats">
+      <div class="stat"><strong>11</strong><span>HTML sayfası</span></div>
+      <div class="stat"><strong>9</strong><span>dinamik kurs</span></div>
+      <div class="stat"><strong>6</strong><span>akademisyen profili</span></div>
+      <div class="stat"><strong>6</strong><span>JavaScript modülü</span></div>
+      <div class="stat"><strong>3.350<span style="display:inline;font-size:14pt;color:var(--accent)">+</span></strong><span>satır kod</span></div>
+    </section>
+
+    <!-- ÖZELLİKLER + TEKNOLOJİLER -->
+    <section class="mid">
+      <div>
+        <div class="sec-title"><span class="no">01</span><h2>Özellikler</h2><span class="rule"></span></div>
+        <div class="features">
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
+            <div><h3>Dinamik kurs kataloğu</h3><p>9 kurs tek veri dosyasından üretilir; kategori filtresi ve dinamik detay sayfaları.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h3l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L21.5 8H6.3"/></svg></div>
+            <div><h3>Sepet ve demo ödeme</h3><p>Tarayıcıda kalıcı sepet, indirim kodları ve sipariş özeti.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+            <div><h3>Üyelik sistemi</h3><p>Kayıt, giriş ve anlık form doğrulama; oturuma göre değişen menü.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <div><h3>Anlık site içi arama</h3><p><code>Ctrl + K</code> ile açılır; Türkçe karakter duyarsız, klavyeyle gezilebilir.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+            <div><h3>3D kampüs haritası</h3><p>SVG Avrupa haritası üzerinde Samsun'dan üç kampüse uzanan bağlantılar.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+            <div><h3>Akademisyen profilleri</h3><p>Tek şablondan 6 profil: akademik geçmiş, yayınlar ve kurslar.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="12" cy="18" r="2"/><path d="m6.8 7 10.4 0M6 7.8l5 8.4M18 8.8l-5 7.4"/></svg></div>
+            <div><h3>Hareket ve etkileşim</h3><p>Canvas ağ animasyonu, sayfa geçişleri, özel imleç ve sayaçlar.</p></div></div>
+          <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="1.6"/><rect x="15" y="9" width="7" height="12" rx="1.6"/><path d="M6 19h6"/></svg></div>
+            <div><h3>Duyarlı ve erişilebilir</h3><p>Mobil uyumlu tasarım, ARIA etiketleri ve azaltılmış hareket desteği.</p></div></div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column">
+        <div class="sec-title"><span class="no">02</span><h2>Teknolojiler</h2><span class="rule"></span></div>
+        <div class="card tech" style="flex:1">
+          <h4>Diller ve web API'leri</h4>
+          <div class="chips">
+            <span class="chip"><i>H</i>HTML5</span>
+            <span class="chip"><i>C</i>CSS3</span>
+            <span class="chip"><i>JS</i>JavaScript</span>
+            <span class="chip alt"><i>◐</i>Canvas API</span>
+            <span class="chip alt"><i>◇</i>SVG</span>
+            <span class="chip alt"><i>▤</i>Web Storage</span>
+            <span class="chip alt"><i>◎</i>IntersectionObserver</span>
+            <span class="chip dim"><i>3D</i>CSS 3D Transforms</span>
+            <span class="chip dim"><i>▦</i>Grid &amp; Flexbox</span>
+            <span class="chip dim"><i>Aa</i>Google Fonts</span>
+          </div>
+
+          <div class="arch">
+            <h4>Modül mimarisi · yükleme sırası</h4>
+            <svg viewBox="0 0 300 118" font-family="JetBrains Mono, monospace">
+              <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" fill="#8fb8de"/></marker></defs>
+              <g stroke="#8fb8de" stroke-opacity=".55" stroke-width="1" fill="none">
+                <path d="M61 59 C 90 59, 88 14, 116 14" marker-end="url(#ar)"/>
+                <path d="M61 59 C 90 59, 88 44, 116 44" marker-end="url(#ar)"/>
+                <path d="M61 59 C 90 59, 88 74, 116 74" marker-end="url(#ar)"/>
+                <path d="M61 59 C 90 59, 88 104, 116 104" marker-end="url(#ar)"/>
+                <path d="M184 14 C 212 14, 212 59, 237 59" marker-end="url(#ar)"/>
+                <path d="M184 44 C 212 44, 212 59, 237 59"/>
+                <path d="M184 74 C 212 74, 212 59, 237 59"/>
+                <path d="M184 104 C 212 104, 212 59, 237 59"/>
+              </g>
+              <g font-size="9" text-anchor="middle">
+                <rect x="1" y="45" width="60" height="28" rx="7" fill="#8fb8de"/><text x="31" y="57.5" fill="#0d1220" font-weight="700">veri.js</text><text x="31" y="67.5" fill="#0d1220" font-size="5.4">veri + yardımcı</text>
+                <g fill="#131a2c" stroke="#8fb8de" stroke-opacity=".45">
+                  <rect x="118" y="4" width="66" height="20" rx="6"/><rect x="118" y="34" width="66" height="20" rx="6"/><rect x="118" y="64" width="66" height="20" rx="6"/><rect x="118" y="94" width="66" height="20" rx="6"/>
+                </g>
+                <g fill="#e6ebf2"><text x="151" y="17.2">hesap.js</text><text x="151" y="47.2">sepet.js</text><text x="151" y="77.2">arama.js</text><text x="151" y="107.2" font-size="7.4">akademisyen.js</text></g>
+                <rect x="239" y="45" width="60" height="28" rx="7" fill="#c9d6e6"/><text x="269" y="57.5" fill="#0d1220" font-weight="700">main.js</text><text x="269" y="67.5" fill="#0d1220" font-size="5.4">efekt + animasyon</text>
+              </g>
+            </svg>
+            <p class="arch-note">Her modül kendi kapsamında (IIFE) çalışır ve ortak <code style="font:500 7.2pt var(--mono);color:var(--accent-2)">window.FE</code> nesnesiyle haberleşir. İçerik yalnızca <b style="color:var(--ink)">veri.js</b>'den beslenir.</p>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- EKRAN GÖRÜNTÜLERİ -->
+    <section>
+      <div class="sec-title"><span class="no">03</span><h2>Ekran görüntüleri</h2><span class="rule"></span></div>
+      <div class="gallery">
+        <div class="shot"><figure><div class="frame"><img src="img/bento.jpg" alt=""></div><figcaption><em>01</em>Kurs vitrini<span>Anasayfa</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/kurslar.jpg" alt=""></div><figcaption><em>02</em>Katalog ve filtre<span>Kurslar</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/kurs-detay.jpg" alt=""></div><figcaption><em>03</em>Kurs detayı<span>Dinamik sayfa</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/akademisyen.jpg" alt=""></div><figcaption><em>04</em>Akademisyen profili<span>Kadro</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/kampusler.jpg" alt=""></div><figcaption><em>05</em>3D kampüs haritası<span>Kampüsler</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/sepet.jpg" alt=""></div><figcaption><em>06</em>Sepet ve özet<span>Sepet</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/arama.jpg" alt=""></div><figcaption><em>07</em>Anlık arama<span>Ctrl + K</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/giris.jpg" alt=""></div><figcaption><em>08</em>Üyelik<span>Giriş / Kayıt</span></figcaption></figure></div>
+      </div>
+    </section>
+
+    <!-- YÜRÜTÜCÜ & DANIŞMAN -->
+    <footer class="card foot">
+      <div>
+        <h5>Proje Yürütücüsü</h5>
+        <div class="name" data-b="yurutucu"></div>
+      </div>
+      <div>
+        <h5>Danışman</h5>
+        <div class="name" data-b="danisman"></div>
+      </div>
+      <div class="motto"><b>Samsun'dan<br><span class="shine">dünyaya.</span></b><span>Samsun · Berlin · Amsterdam · Varşova</span></div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+/* bilgileri yerleştir */
+document.querySelectorAll('[data-b]').forEach(function (el) { el.textContent = BILGI[el.getAttribute('data-b')] || ''; });
+
+/* arka plandaki ağ deseni (her açılışta aynı: sabit tohumlu rastgele) */
+(function () {
+  var svg = document.getElementById('net'), W = 297, H = 420, s = 7;
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  function r() { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }
+  var pts = [], i, j;
+  for (i = 0; i < 150; i++) {
+    var y = r() * H;
+    /* üst kısımda daha yoğun */
+    if (y > 150 && r() < .55) y = r() * 150;
+    pts.push([r() * W, y]);
+  }
+  var out = '';
+  for (i = 0; i < pts.length; i++) for (j = i + 1; j < pts.length; j++) {
+    var dx = pts[i][0] - pts[j][0], dy = pts[i][1] - pts[j][1], d = Math.sqrt(dx * dx + dy * dy);
+    if (d < 26) out += '<line x1="' + pts[i][0].toFixed(1) + '" y1="' + pts[i][1].toFixed(1) + '" x2="' + pts[j][0].toFixed(1) + '" y2="' + pts[j][1].toFixed(1) + '" stroke="#8fb8de" stroke-opacity="' + (0.16 * (1 - d / 26)).toFixed(3) + '" stroke-width=".22"/>';
+  }
+  pts.forEach(function (p) { out += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (0.35 + r() * .45).toFixed(2) + '" fill="#8fb8de" fill-opacity="' + (0.18 + r() * .3).toFixed(2) + '"/>'; });
+  svg.innerHTML = out;
+})();
+</script>
+</body>
+</html>

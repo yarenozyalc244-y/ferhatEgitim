@@ -1,0 +1,24 @@
+Lottie animasyonları — LottieFiles (Lottie Simple License, ücretsiz ticari kullanım).
+Renkler sayfada js/animasyon.js tarafından site paletine çevrilir.
+
+bos-sepet   https://lottiefiles.com/free-animation/empty-cart-JGk8F13YhI
+basarili    https://lottiefiles.com/free-animation/success-0u6rqMvimp
+hata        https://lottiefiles.com/free-animation/failed-e5cQFDEtLv
+konfeti     https://lottiefiles.com/free-animation/confetti-3ofTs67sBx
+mesaj       https://lottiefiles.com/free-animation/mail-sent-successfully-9ZPWQb5Tux
+sonuc-yok   https://lottiefiles.com/free-animation/no-results-4SG5a6XvvV
+bos-kutu    https://lottiefiles.com/free-animation/box-empty-fI9cWkcZdg
+destek      https://lottiefiles.com/free-animation/customer-support-NeGfX1EClR
+ogrenci     https://lottiefiles.com/free-animation/student-YSyIYv8kL6
+dogrulandi  https://lottiefiles.com/free-animation/verification-LEA9QDDveF
+sertifika   https://lottiefiles.com/free-animation/certificate-38WWnE1OJB
+bildirim    https://lottiefiles.com/free-animation/happy-notification-bell-uSq4eao1q1
+siparis-bos https://lottiefiles.com/free-animation/shopping-bag-7l8pk3Fa7d
+fatura      https://lottiefiles.com/free-animation/4-receipt-rKTous1oV9
+profil      https://lottiefiles.com/free-animation/profile-Qc30rvUlbW
+giris-anim     https://lottiefiles.com/free-animation/login-0BOX9ErHY2
+kayit-anim     https://lottiefiles.com/free-animation/login-character-animation-X7AVI7Paxg
+basarili-giris https://lottiefiles.com/free-animation/login-success-jcbmqAon5T
+tarama         https://lottiefiles.com/free-animation/doc-scan-h4crCHniv7
+onay-rozeti    https://lottiefiles.com/free-animation/verified-badge-XCNssBdXcM
+bulunamadi     https://lottiefiles.com/free-animation/error-animation-HErzhRh2y8

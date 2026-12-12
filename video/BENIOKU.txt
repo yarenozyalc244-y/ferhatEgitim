@@ -1,0 +1,23 @@
+GERÇEK DERS VİDEOLARI NASIL EKLENİR?
+=====================================
+
+Ders sayfasındaki her modülde, quizden önce bir "ders videosu" adımı var.
+Şu an bu videolar sitenin kendisinin oluşturduğu animasyonlu, seslendirmeli
+anlatımlardır (js/video.js). Bir modül için gerçek bir video çektiğinizde:
+
+1) Videoyu MP4 (H.264) olarak bu klasöre koyun. Önerilen ad:
+     <kurs>-<modül no>.mp4      örn.  full-stack-web-1.mp4
+
+   Kurs adları:
+     full-stack-web, python-veri-bilimi, yapay-zeka, siber-guvenlik,
+     bulut-devops, flutter-mobil, oyun-unity, veritabani-sql, ui-ux
+
+2) js/videolar.js dosyasını açıp listeye bir satır ekleyin:
+     'full-stack-web-1': 'video/full-stack-web-1.mp4',
+
+O modülde artık animasyon yerine sizin videonuz oynar. Kurallar aynıdır:
+öğrenci videonun en az %90'ını gerçekten izleyip sona gelince quiz açılır;
+ileri sarılan kısımlar izlenmiş sayılmaz.
+
+Not: Videolar büyük dosyalardır; siteyi bir sunucuya koyarken bu klasörü de
+yüklemeyi unutmayın.
