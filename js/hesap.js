@@ -37,6 +37,33 @@
     FE.depo.yaz(K_KULLANICILAR, l);
   }
   function aktif() { var e = FE.depo.oku(K_OTURUM, null); return e ? bul(e) : null; }
+
+  /* ---------- Örnek (demo) hesap ----------
+     Sunumda her tarayıcıda aynı bilgilerle giriş yapılabilsin diye
+     tarayıcıda yoksa eklenir:  demo@ferhategitim.com  /  Demo1234!
+     "Python ile Veri Bilimi" kursu satın alınmış, tüm modülleri,
+     videoları ve laboratuvarı bitirilmiş; sertifikası verilmiştir.
+     Hesap zaten varsa üzerine yazılmaz (yapılan değişiklikler korunur). */
+  var DEMO = { ad: 'Deniz Yılmaz', eposta: 'demo@ferhategitim.com', sifre: 'Demo1234!', kurs: 'python-veri-bilimi' };
+  (function demoHesap() {
+    var c = FE.kurs(DEMO.kurs);
+    if (!c || bul(DEMO.eposta)) return;
+    var kayit = '2026-09-01T09:00:00.000Z', alis = '2026-09-01T09:20:00.000Z', bitis = '2026-11-20T16:40:00.000Z';
+    var n = c.mufredat.length, videolar = [], k = {};
+    for (var i = 0; i < n; i++) videolar.push(true);
+    k.ad = DEMO.ad; k.eposta = DEMO.eposta; k.sifre = sifreOzeti(DEMO.eposta, DEMO.sifre); k.tarih = kayit;
+    k.kurslar = [c.slug];
+    k.ilerleme = {}; k.ilerleme[c.slug] = n;
+    k.tamamlanan = {}; k.tamamlanan[c.slug] = bitis;
+    k.video = {}; k.video[c.slug] = videolar;
+    k.lab = {}; k.lab[c.slug] = [true, true, true];
+    k.siparisler = [{
+      kalemler: [{ slug: c.slug, ad: c.ad, fiyat: c.fiyat, liste: c.eski }],
+      liste: c.eski, kampanya: c.eski - c.fiyat, kod: null, kodYuzde: 0, kodInd: 0, toplam: c.fiyat,
+      tarih: alis, no: 'FES-' + new Date(alis).getFullYear() + '-' + ('000000' + ozet('siparis:' + DEMO.eposta + ':' + alis).toUpperCase()).slice(-6)
+    }];
+    guncelle(k);
+  })();
   function basHarf(ad) {
     return ad.trim().split(/\s+/).slice(0, 2).map(function (p) { return p.charAt(0); }).join('').toLocaleUpperCase('tr-TR');
   }

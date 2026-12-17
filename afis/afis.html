@@ -31,7 +31,7 @@ body { font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: anti
   radial-gradient(160mm 120mm at 100% 100%, rgba(143,184,222,.09), transparent 70%),
   var(--bg); }
 #net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-.inner { position: relative; z-index: 1; height: 100%; padding: 9mm 14mm 10mm; display: flex; flex-direction: column; gap: 4.1mm; }
+.inner { position: relative; z-index: 1; height: 100%; padding: 9mm 14mm 10mm; display: flex; flex-direction: column; gap: 3.7mm; }
 
 /* ---------- ortak ---------- */
 .label { display: inline-flex; align-items: center; gap: 2.2mm; padding: 1.5mm 3.6mm; border: .3mm solid rgba(143,184,222,.35); border-radius: 20mm; background: rgba(143,184,222,.06);
@@ -89,35 +89,36 @@ body { font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: anti
 .stat span { display: block; margin-top: 1.3mm; font-size: 7.8pt; color: var(--muted); }
 
 /* ---------- özellikler + teknolojiler ---------- */
-.mid { display: grid; grid-template-columns: 1fr 86mm; gap: 5mm; }
+.mid { display: grid; grid-template-columns: 1fr 98mm; gap: 5mm; }
 .mid > div:first-child { display: flex; flex-direction: column; }
-.features { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 2.2mm; }
-.feat { padding: 2.6mm 2.8mm 2.7mm; display: grid; grid-template-columns: 7.6mm 1fr; gap: 0 2.4mm; align-items: start; }
-.feat .ic { width: 7.6mm; height: 7.6mm; border-radius: 2.2mm; display: grid; place-items: center; border: .3mm solid rgba(143,184,222,.3); background: rgba(143,184,222,.07); color: var(--accent); }
-.feat .ic svg { width: 4.1mm; height: 4.1mm; }
-.feat h3 { font: 600 9pt/1.15 var(--head); letter-spacing: -.01em; margin: .3mm 0 .9mm; }
-.feat p { font-size: 7.1pt; line-height: 1.4; color: #a3adbf; }
+.features { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 1.8mm; }
+.feat { padding: 2mm 2.6mm; display: grid; grid-template-columns: 7mm 1fr; gap: 0 2.2mm; align-items: center; }
+.feat .ic { width: 7mm; height: 7mm; border-radius: 2.2mm; display: grid; place-items: center; border: .3mm solid rgba(143,184,222,.3); background: rgba(143,184,222,.07); color: var(--accent); }
+.feat .ic svg { width: 3.8mm; height: 3.8mm; }
+.feat h3 { font: 600 8.8pt/1.15 var(--head); letter-spacing: -.01em; margin: 0 0 .6mm; white-space: nowrap; }
+.feat p { font-size: 7.1pt; line-height: 1.3; color: #a3adbf; white-space: nowrap; }
 .feat code { font: 500 6.8pt var(--mono); color: var(--accent-2); }
 
-.tech { padding: 3.4mm 3.8mm; display: flex; flex-direction: column; }
-.tech h4 { font: 500 7.5pt var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 2.6mm; }
-.chips { display: flex; flex-wrap: wrap; gap: 1.3mm; }
+.tech { padding: 3mm 3.6mm; display: flex; flex-direction: column; }
+.tech h4 { font: 500 7.2pt var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 2mm; }
+.chips { display: flex; flex-wrap: wrap; gap: 1.1mm; }
 .chip { display: inline-flex; align-items: center; gap: 1.3mm; padding: .9mm 2.1mm .9mm 1.1mm; border-radius: 20mm; border: .3mm solid var(--line); background: rgba(255,255,255,.035); font: 500 7.3pt var(--sans); }
 .chip i { width: 4.2mm; height: 4.2mm; border-radius: 50%; display: grid; place-items: center; font: 700 5.2pt var(--mono); font-style: normal; color: var(--bg); background: var(--accent); }
 .chip.alt i { background: var(--accent-2); }
 .chip.dim i { background: #5d6a82; color: var(--ink); }
-.arch { margin-top: 2.6mm; padding-top: 2.6mm; border-top: .3mm solid var(--line); }
+.arch { margin-top: 2.2mm; padding-top: 2.2mm; border-top: .3mm solid var(--line); }
 .arch svg { display: block; width: 100%; height: auto; }
-.arch-note { margin-top: 2mm; font-size: 7.1pt; line-height: 1.5; color: var(--muted); }
+.arch-note { margin-top: 1.4mm; font-size: 7pt; line-height: 1.5; color: var(--muted); }
 .zero { margin-top: auto; padding: 3mm 3.4mm; border-radius: 3mm; background: rgba(143,184,222,.08); border: .3mm dashed rgba(143,184,222,.35); font-size: 8.2pt; line-height: 1.45; color: var(--accent-2); }
 .zero b { color: var(--ink); }
 
 /* ---------- ekran görüntüleri ---------- */
-.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4mm 3.4mm; }
-.shot figure { margin: 0; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 3.6mm; }
+.shot figure { margin: 0; position: relative; }
 .shot .frame { border-radius: 2.6mm; overflow: hidden; border: .3mm solid rgba(255,255,255,.12); background: #0b101c; box-shadow: 0 4mm 10mm -4mm rgba(0,0,0,.7); }
-.shot img { display: block; width: 100%; aspect-ratio: 16 / 8.6; object-fit: cover; object-position: top; }
-.shot figcaption { display: flex; gap: 2mm; align-items: baseline; margin-top: 1.4mm; font: 600 8.2pt var(--head); }
+.shot img { display: block; width: 100%; aspect-ratio: 16 / 8.8; object-fit: cover; object-position: top; }
+.shot figcaption { position: absolute; left: .3mm; right: .3mm; bottom: .3mm; display: flex; gap: 2mm; align-items: baseline; padding: 5mm 3mm 1.8mm; border-radius: 0 0 2.3mm 2.3mm;
+  background: linear-gradient(180deg, rgba(8,12,22,0), rgba(8,12,22,.88) 55%); font: 600 9pt var(--head); }
 .shot figcaption em { font: 500 6.8pt var(--mono); font-style: normal; color: var(--accent); }
 .shot figcaption span { font: 400 7.4pt var(--sans); color: var(--muted); margin-left: auto; white-space: nowrap; }
 
@@ -200,29 +201,29 @@ var BILGI = {
         <div class="sec-title"><span class="no">01</span><h2>Özellikler</h2><span class="rule"></span></div>
         <div class="features">
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
-            <div><h3>Dinamik kurs kataloğu</h3><p>9 kurs tek veri dosyasından üretilir; kategori filtresi ve detay sayfaları.</p></div></div>
+            <div><h3>Dinamik kurs kataloğu</h3><p>9 kurs · filtre · detay sayfası</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.5 3.5h3l2.4 11.6a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2L21.5 8H6.3"/></svg></div>
-            <div><h3>Sepet ve demo ödeme</h3><p>Sepete uçan ürün animasyonu, indirim kodu ve sipariş özeti.</p></div></div>
+            <div><h3>Sepet ve demo ödeme</h3><p>İndirim kodu, sipariş özeti</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
-            <div><h3>Üyelik ve Hesabım</h3><p>İlerleme, sertifikalar, siparişler, fatura, bildirimler ve avatar.</p></div></div>
+            <div><h3>Üyelik ve Hesabım</h3><p>İlerleme, sertifika, fatura</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
-            <div><h3>Anlık site içi arama</h3><p><code>Ctrl + K</code> ile açılır; Türkçe karakter duyarsız, klavyeyle gezilir.</p></div></div>
+            <div><h3>Anlık site içi arama</h3><p><code>Ctrl + K</code> ile her yerden</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div>
-            <div><h3>WebGL dünya küresi</h3><p>Noktalı kıtalar; Samsun'dan kampüslere akan veri yayları, sürüklenebilir.</p></div></div>
+            <div><h3>WebGL dünya küresi</h3><p>Sürüklenebilir 3D küre</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
-            <div><h3>3D kampüs haritası</h3><p>Natural Earth sınırlarıyla Avrupa; şehirlerde ışık sütunları.</p></div></div>
+            <div><h3>3D kampüs haritası</h3><p>Avrupa'da 3 kampüs</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8M8 17h5"/></svg></div>
-            <div><h3>Blog ve 3D kapaklar</h3><p>6 yazının her birine konusuna özel animasyonlu Three.js sahnesi.</p></div></div>
+            <div><h3>Blog ve 3D kapaklar</h3><p>Her yazıya özel 3D sahne</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
-            <div><h3>Akademisyen profilleri</h3><p>Tek şablondan 6 profil: akademik geçmiş, yayınlar ve kurslar.</p></div></div>
+            <div><h3>Akademisyen profilleri</h3><p>Tek şablondan 6 profil</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m9 8.8 2 2 4-4M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7"/></svg></div>
-            <div><h3>Yorum ve sertifika</h3><p>Kurs yorumları ve yıldız dağılımı; numarayla sertifika doğrulama.</p></div></div>
+            <div><h3>Yorum ve sertifika</h3><p>Yıldızlı yorum, doğrulama</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" stroke="none"/></svg></div>
-            <div><h3>TR / EN · iki tema</h3><p>Tek tıkla İngilizce; açık / koyu tema, tercihler hatırlanır.</p></div></div>
+            <div><h3>TR / EN · iki tema</h3><p>Açık / koyu, hatırlanır</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="12" cy="18" r="2"/><path d="m6.8 7 10.4 0M6 7.8l5 8.4M18 8.8l-5 7.4"/></svg></div>
-            <div><h3>Hareket ve Lottie</h3><p>Logolu sayfa geçişi, ağ imleci, 3D kart eğimi, 21 Lottie animasyonu.</p></div></div>
+            <div><h3>Hareket ve Lottie</h3><p>21 Lottie, sayfa geçişleri</p></div></div>
           <div class="card feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.2" r="1.4" fill="currentColor" stroke="none"/><path d="M7 9.8c3.3.9 6.7.9 10 0M12 10.6v3.6M12 14.2l-2.6 4.4M12 14.2l2.6 4.4"/></svg></div>
-            <div><h3>Erişilebilirlik paneli</h3><p>Yazı boyutu, kontrast, disleksi yazısı, sesli okuma, okuma kılavuzu.</p></div></div>
+            <div><h3>Erişilebilirlik paneli</h3><p>Kontrast, sesli okuma</p></div></div>
         </div>
       </div>
 
@@ -247,7 +248,7 @@ var BILGI = {
 
           <div class="arch">
             <h4>Modül mimarisi · yükleme sırası</h4>
-            <svg viewBox="0 3 300 117" style="max-height:30mm" font-family="JetBrains Mono, monospace">
+            <svg viewBox="0 3 300 117" style="max-height:25mm" font-family="JetBrains Mono, monospace">
               <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" fill="#8fb8de"/></marker></defs>
               <g stroke="#8fb8de" stroke-opacity=".5" stroke-width="1" fill="none">
                 <path d="M48 66 C 56 66, 56 26, 63 26" marker-end="url(#ar)"/><path d="M48 66 L 63 66" marker-end="url(#ar)"/><path d="M48 66 C 56 66, 56 106, 63 106" marker-end="url(#ar)"/>
@@ -270,7 +271,7 @@ var BILGI = {
                 <g fill="#8a94a8" font-size="4.8"><text x="89" y="9">TR / EN</text><text x="153" y="29">üyelik · sepet</text><text x="219" y="9">arayüz</text></g>
               </g>
             </svg>
-            <p class="arch-note">Modüller IIFE içinde çalışır, ortak <code style="font:500 6.8pt var(--mono);color:var(--accent-2)">window.FE</code> nesnesiyle haberleşir; içerik ve çeviriler ayrı dosyalarda.</p>
+            <p class="arch-note">IIFE modüller, ortak <code style="font:500 6.8pt var(--mono);color:var(--accent-2)">window.FE</code> nesnesiyle haberleşir.</p>
           </div>
 
           
@@ -288,12 +289,11 @@ var BILGI = {
         <div class="shot"><figure><div class="frame"><img src="img/akademisyen.jpg" alt=""></div><figcaption><em>04</em>Akademisyen profili<span>Kadro</span></figcaption></figure></div>
         <div class="shot"><figure><div class="frame"><img src="img/kampusler.jpg" alt=""></div><figcaption><em>05</em>3D kampüs haritası<span>Kampüsler</span></figcaption></figure></div>
         <div class="shot"><figure><div class="frame"><img src="img/sepet.jpg" alt=""></div><figcaption><em>06</em>Sepet ve özet<span>Sepet</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/arama.jpg" alt=""></div><figcaption><em>07</em>Anlık arama<span>Ctrl + K</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/giris.jpg" alt=""></div><figcaption><em>08</em>Üyelik<span>Giriş / Kayıt</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/blog.jpg" alt=""></div><figcaption><em>09</em>Blog ve 3D kapaklar<span>Blog</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/hesabim.jpg" alt=""></div><figcaption><em>10</em>Hesabım paneli<span>Bildirimler</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/sertifika.jpg" alt=""></div><figcaption><em>11</em>Sertifika doğrulama<span>Sertifika</span></figcaption></figure></div>
-        <div class="shot"><figure><div class="frame"><img src="img/erisim.jpg" alt=""></div><figcaption><em>12</em>Erişilebilirlik<span>Açık tema · EN</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/blog.jpg" alt=""></div><figcaption><em>07</em>Blog ve 3D kapaklar<span>Blog</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/hesabim.jpg" alt=""></div><figcaption><em>08</em>Hesabım paneli<span>Bildirimler</span></figcaption></figure></div>
+        <div class="shot"><figure><div class="frame"><img src="img/erisim.jpg" alt=""></div><figcaption><em>09</em>Erişilebilirlik<span>Açık tema · EN</span></figcaption></figure></div>
+        <!-- yer kalmadığı için çıkarılanlar (istenirse yukarıdakilerle değiştirilebilir):
+             img/arama.jpg (Anlık arama · Ctrl + K), img/giris.jpg (Üyelik · Giriş / Kayıt), img/sertifika.jpg (Sertifika doğrulama) -->
       </div>
     </section>
 
